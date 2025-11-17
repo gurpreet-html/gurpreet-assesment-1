@@ -1,0 +1,62 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    background: #f8f5f1;
+    display: flex;
+}
+
+.background{
+   max-width: 1050px;
+    height: 550px;
+    background-color: rgb(230, 203, 155);
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+    margin: 25px;
+}
+
+.card{
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    position: relative;
+     box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+     transition: 0.3s ease;
+     height: 100px;
+     margin: 30px;
+     margin-left: 20px;
+     margin-right: 20px;
+}
+
+.card:hover{
+    transform: translateY(-4px);
+
+}
+.card h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom:10px ;
+}
+.price {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #c89b3c;
+}
+
+.card p {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #777;
+    line-height: 1.5;
+}
+
+.menu-selection{
+    padding: 40px 20px;
+
+}
